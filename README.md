@@ -55,3 +55,5 @@ Frontend will call the backend at `/api/*` via Vite proxy.
 - The AI layer (OpenAI) optionally refines reasons/suggestions and chat answers.
 - User accept/reject feedback is saved in `localStorage` and sent back as threshold bias.
 
+# ai-video-editing-helper
+ai-video-editing-helper
